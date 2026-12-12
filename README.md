@@ -32,3 +32,12 @@ Este pacote usa o método xdelta: você baixa só as diferenças e o aplicador m
 - O aplicador só funciona com o arquivo original da Amazon Games; com outra versão ele avisa e não altera nada.
 - Nos títulos com a fonte estilizada do jogo, os acentos foram retirados de propósito (a fonte não tem esses caracteres). No restante do jogo, os acentos aparecem normalmente.
 - Tradução feita por fã, sem afiliação com a TeamSuneat ou a NEOWIZ.
+
+## Não sabe instalar? Peça ajuda a uma IA
+
+Se você não tem costume com GitHub ou com instalar traduções, uma IA pode te guiar passo a passo. Copie o texto abaixo e cole numa IA (ChatGPT, Gemini, Muse etc.):
+
+```text
+Me ajuda a instalar a tradução PT-BR de Blade Assault deste projeto: https://github.com/josegoncalvesrty-code/Blade-Assault-Traducao-PTBR-AmazonGames
+Explique em português simples, um passo de cada vez, e espere eu confirmar cada passo antes de passar pro próximo. Se eu mandar uma foto ou uma mensagem de erro, me diga o que fazer.
+```
