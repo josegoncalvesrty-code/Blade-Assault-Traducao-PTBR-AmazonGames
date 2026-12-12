@@ -14,6 +14,7 @@ Blade Assault de PC na Amazon Games (testado na v1.29). Para a versão Steam, us
 
 - [Releases](../../releases) — pacote xdelta (1,3 MB)
 - [Google Drive](https://drive.google.com/drive/folders/1aEkAcJD--oXD_-RRkh_aV6_2vXWPpUze) — mesmo pacote
+- [Internet Archive](https://archive.org/details/blade-assault-traducao-ptbr-amazon-games) — mesmo pacote
 
 ## Instalação
 
